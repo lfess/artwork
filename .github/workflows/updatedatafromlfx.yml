@@ -1,0 +1,21 @@
+name: Update Data From LFX
+on:
+  schedule:
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: jmertic/lfx-tac-actions@947e14aec393632860682fad1cb9684bbd21a97f # 20261202
+        with:
+          updateprojects: false
+          updatetacmembers: false
+          updatetacagendaitems: false
+          updateclomonitor: false
+          updateartwork: true
+          slug: lf-energy-standards-and-specifications
+        env:
+          repository: ${{ github.repository }}
+          ref: ${{ github.ref }}
+          token: ${{ steps.app-token.outputs.token }}
