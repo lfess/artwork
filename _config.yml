@@ -1,4 +1,4 @@
-title: LF Energy Standards and Specifications Artwork
+title: LF Energy Standards and Specifications Logos and Artwork
 description: >-
   Logos and artwork for LF Energy Standards and Specifications and it's hosted working groups
 
@@ -9,28 +9,37 @@ theme_color_1: add8e6
 theme_color_2: add8e6
 favicon: assets/img/favicon.png
 github_repo: https://github.com/lfess/artwork
-trademark_text: Use of any trademark or logo is subject to the trademark policy available at <a href="https://www.linuxfoundation.org/trademark-usage">https://www.linuxfoundation.org/trademark-usage</a> with the key excepts available at <a href="LICENSE.md">LICENSE.md</a>. Questions? Please email <a href="mailto:info@lfess.energy">info@lfess.energy</a>. 
-logo_categories:
-  - Working Groups
-  - Other Logos
 ga_tracking_id: 361402579
 
+# categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
+logo_categories:
+  - Working Groups
+  - Other Artwork
+  - Archived
+
+# maps each directory to a category and level by default so you don't need to specific this in each one; can be overriden however in each directory's README.md file frontmatter
 defaults:
   - scope:
-      path: "other"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "other"
+      type: "pages"
     values:
       layout: "logos"
-      level: "Other Logos"
+      level: "Other Artwork"
   - scope:
-      path: "projects"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "projects"
+      type: "pages"
     values:
       layout: "logos"
       level: "Working Groups"
 
+# don't touch ;-)
 readme_index:
   with_frontmatter: true
-plugins:
-  - jekyll-remote-theme
-remote_theme: jmertic/artwork-template
+theme: artwork-template
+exclude:
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock
+  - lfess-artwork
+  - scripts
