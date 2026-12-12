@@ -6,6 +6,7 @@ theme_color_1: add8e6
 theme_color_2: add8e6
 github_repo: https://github.com/lfess/artwork
 ga_tracking_id: 361402579
+entity: JDF
 
 # categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
